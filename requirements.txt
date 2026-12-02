@@ -1,0 +1,4 @@
+# MySQL driver (used only when DBHOST is set), as in the DS2022 SQL class
+mysql-connector-python==9.1.0
+# Test runner
+pytest==8.3.4

@@ -1,0 +1,177 @@
+
+===== Environment =====
+UTC time:        2026-12-01T22:30:34Z
+Hostname:        ip-172-31-29-126
+Instance ID:     i-03af1518270aed838
+Instance type:   t3.micro
+Availability AZ: us-east-1b
+Public hostname: ec2-54-227-114-12.compute-1.amazonaws.com
+AMI:             ami-0b6d9d3d33ba97d99
+OS:              Ubuntu 26.04 LTS
+Architecture:    x86_64
+Docker:          client 29.10.1, server 29.10.1
+
+===== Build: docker build -t airports-etl . =====
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 650B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.5s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 183B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 29.20kB done
+#4 DONE 0.1s
+
+#5 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.0s done
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.1s done
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 5.24MB / 12.12MB 0.2s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.3s done
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 7.34MB / 29.84MB 0.2s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.4s done
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.0s done
+#5 DONE 1.6s
+
+#5 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.6s done
+#5 DONE 2.2s
+
+#5 [1/8] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.0s done
+#5 DONE 2.2s
+
+#6 [2/8] WORKDIR /app
+#6 DONE 0.2s
+
+#7 [3/8] COPY requirements.txt .
+#7 DONE 0.0s
+
+#8 [4/8] RUN pip install --no-cache-dir -r requirements.txt
+#8 2.174 Collecting mysql-connector-python==9.1.0 (from -r requirements.txt (line 2))
+#8 2.217   Downloading mysql_connector_python-9.1.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (6.0 kB)
+#8 2.258 Collecting pytest==8.3.4 (from -r requirements.txt (line 4))
+#8 2.269   Downloading pytest-8.3.4-py3-none-any.whl.metadata (7.5 kB)
+#8 2.283 Collecting iniconfig (from pytest==8.3.4->-r requirements.txt (line 4))
+#8 2.293   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#8 2.310 Collecting packaging (from pytest==8.3.4->-r requirements.txt (line 4))
+#8 2.322   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#8 2.337 Collecting pluggy<2,>=1.5 (from pytest==8.3.4->-r requirements.txt (line 4))
+#8 2.348   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#8 2.366 Downloading mysql_connector_python-9.1.0-cp312-cp312-manylinux_2_28_x86_64.whl (34.4 MB)
+#8 2.628    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 34.4/34.4 MB 143.5 MB/s eta 0:00:00
+#8 2.640 Downloading pytest-8.3.4-py3-none-any.whl (343 kB)
+#8 2.653 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+#8 2.664 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#8 2.675 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#8 2.794 Installing collected packages: pluggy, packaging, mysql-connector-python, iniconfig, pytest
+#8 4.016 Successfully installed iniconfig-2.3.1 mysql-connector-python-9.1.0 packaging-26.4 pluggy-1.7.0 pytest-8.3.4
+#8 4.017 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 4.140 
+#8 4.140 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 4.140 [notice] To update, run: pip install --upgrade pip
+#8 DONE 4.4s
+
+#9 [5/8] COPY pipeline.py pytest.ini ./
+#9 DONE 0.1s
+
+#10 [6/8] COPY tests/ tests/
+#10 DONE 0.0s
+
+#11 [7/8] COPY examples/ examples/
+#11 DONE 0.0s
+
+#12 [8/8] COPY data/sample/ /data/
+#12 DONE 0.0s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 4.8s done
+#13 exporting manifest sha256:039b34728fa59eab861c03dd4d61f71620711eae52c3b82aa656bf17fd80c990 0.0s done
+#13 exporting config sha256:cafcbe8360d719da17f3f95ccacfb5f38c0649adfeaa532c519e91d887d8da98 0.0s done
+#13 exporting attestation manifest sha256:1698e4d9d876f143c9e403d8b49eb9e36dbdf648312a06e924a3ceecb5d48415 0.0s done
+#13 exporting manifest list sha256:17a0ba8a3b69b9accf11a8aca2dad21b464a9571d97936344040fc6ff057c145 0.0s done
+#13 naming to docker.io/library/airports-etl:latest
+#13 naming to docker.io/library/airports-etl:latest done
+#13 unpacking to docker.io/library/airports-etl:latest
+#13 unpacking to docker.io/library/airports-etl:latest 1.1s done
+#13 DONE 6.0s
+Image sha256:17a0ba8a3b69b9accf11a8aca2dad21b464a9571d97936344040fc6ff057c145  linux/amd64  created 2026-12-01T22:30:42.90389445Z
+
+===== Pipeline: docker run --rm -v "$PWD/output:/output" airports-etl =====
+INFO Read 30 airports, rejected 10, removed 1 duplicates, wrote 4 countries to /output/airport_counts.csv in 0.00 s
+exit status: 0
+
+===== Saved output on the instance's disk (container already removed) =====
+No airports-etl containers left
+total 8
+-rw-r--r-- 1 root root 87 Dec  1 22:30 airport_counts.csv
+-rw-r--r-- 1 root root 98 Dec  1 22:30 run_metrics.json
+--- output/airport_counts.csv
+iso_country,country_name,airports
+IS,Iceland,8
+LU,Luxembourg,3
+MT,Malta,1
+NA,Namibia,7
+--- output/run_metrics.json
+{
+  "read": 30,
+  "rejected": 10,
+  "duplicates": 1,
+  "written": 4,
+  "elapsed_seconds": 0.001
+}
+48e46ab5ccbdc977a646d6f64733498f50c24600bed30193e661ad4a4e6c11ec  output/airport_counts.csv
+5f81bbf0ccacea7c08098409efc085337b00d6f9ccfaf5379c0dcfa8e1ac9b56  output/run_metrics.json
+output/airport_counts.csv matches examples/airport_counts_sample.csv
+
+===== Tests: docker run --rm airports-etl python -m pytest -v =====
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.3.4, pluggy-1.7.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /app
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 24 items
+
+tests/test_pipeline.py::test_extract_airports_sample_gives_30_records_with_all_fields PASSED [  4%]
+tests/test_pipeline.py::test_extract_countries_sample_gives_code_to_name_map PASSED [  8%]
+tests/test_pipeline.py::test_filter_keeps_only_large_medium_small_airports PASSED [ 12%]
+tests/test_pipeline.py::test_filter_with_custom_types_keeps_only_those_types PASSED [ 16%]
+tests/test_pipeline.py::test_remove_duplicates_keeps_first_row_per_id PASSED [ 20%]
+tests/test_pipeline.py::test_add_country_names_adds_name_field PASSED    [ 25%]
+tests/test_pipeline.py::test_count_by_country_counts_and_sorts_by_name PASSED [ 29%]
+tests/test_pipeline.py::test_transform_reports_read_rejected_duplicate_counts PASSED [ 33%]
+tests/test_pipeline.py::test_filter_rejects_airport_with_missing_country_code[] PASSED [ 37%]
+tests/test_pipeline.py::test_filter_rejects_airport_with_missing_country_code[   ] PASSED [ 41%]
+tests/test_pipeline.py::test_add_country_names_rejects_unknown_country_code PASSED [ 45%]
+tests/test_pipeline.py::test_extract_missing_file_raises_error PASSED    [ 50%]
+tests/test_pipeline.py::test_main_with_missing_input_folder_exits_with_status_1 PASSED [ 54%]
+tests/test_pipeline.py::test_load_writes_header_and_rows_and_creates_folder PASSED [ 58%]
+tests/test_pipeline.py::test_save_metrics_writes_json_with_all_counts PASSED [ 62%]
+tests/test_pipeline.py::test_run_on_sample_produces_expected_output_file PASSED [ 66%]
+tests/test_pipeline.py::test_run_on_sample_saves_metrics_next_to_output PASSED [ 70%]
+tests/test_pipeline.py::test_db_config_without_dbhost_is_none PASSED     [ 75%]
+tests/test_pipeline.py::test_db_config_reads_env_with_defaults PASSED    [ 79%]
+tests/test_pipeline.py::test_db_config_with_missing_or_invalid_setting_raises[env0] PASSED [ 83%]
+tests/test_pipeline.py::test_db_config_with_missing_or_invalid_setting_raises[env1] PASSED [ 87%]
+tests/test_pipeline.py::test_load_mysql_creates_table_replaces_rows_and_commits PASSED [ 91%]
+tests/test_pipeline.py::test_load_mysql_error_rolls_back_and_raises PASSED [ 95%]
+tests/test_pipeline.py::test_run_on_sample_loads_expected_rows_into_mysql SKIPPED [100%]
+
+======================== 23 passed, 1 skipped in 0.09s =========================
+exit status: 0
+
+===== Summary =====
+build=0 pipeline=0 tests=0 mysql=skipped
+Finished:        2026-12-01T22:30:50Z

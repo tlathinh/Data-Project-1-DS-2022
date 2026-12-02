@@ -1,0 +1,26 @@
+===== Run published image without build or GHCR login =====
+UTC time: 2026-12-02T00:03:32Z
+Docker config: empty (no registry credentials), fresh empty working folder
+Local copies of ghcr.io/tlathinh/airports-etl before pull: 0
+
+$ docker pull ghcr.io/tlathinh/airports-etl:1.0.0
+Digest: sha256:d02c6b566dd09df50d5908db5b799f08bc5fcd855e5724daa82b385eb7708e0d
+Status: Downloaded newer image for ghcr.io/tlathinh/airports-etl:1.0.0
+
+$ docker run --rm -v "$(pwd)/output:/output" ghcr.io/tlathinh/airports-etl:1.0.0
+INFO Read 30 airports, rejected 10, removed 1 duplicates, wrote 4 countries to /output/airport_counts.csv in 0.00 s
+exit status: 0
+
+$ ls output && cat output/airport_counts.csv
+airport_counts.csv
+run_metrics.json
+iso_country,country_name,airports
+IS,Iceland,8
+LU,Luxembourg,3
+MT,Malta,1
+NA,Namibia,7
+(matches examples/airport_counts_sample.csv)
+
+$ docker run --rm ghcr.io/tlathinh/airports-etl:1.0.0 python -m pytest -q
+23 passed, 1 skipped in 0.16s
+exit status: 0

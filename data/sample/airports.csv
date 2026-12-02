@@ -1,0 +1,31 @@
+id,ident,type,name,latitude_deg,longitude_deg,elevation_ft,continent,iso_country,iso_region,municipality,scheduled_service,icao_code,iata_code,gps_code,local_code,home_link,wikipedia_link,keywords
+117,BIAR,large_airport,Akureyri International Airport,65.656573,-18.072018,6,EU,IS,IS-6,Akureyri,yes,BIAR,AEY,BIAR,,https://www.innanlandsflugvellir.is/en/akureyri-airport/,https://en.wikipedia.org/wiki/Akureyri_Airport,
+123,BIKF,large_airport,Keflavik International Airport,63.985001,-22.6056,171,EU,IS,IS-2,Reykjavík,yes,BIKF,KEF,BIKF,,https://www.isavia.is/en/keflavik-airport,https://en.wikipedia.org/wiki/Keflav%C3%ADk_International_Airport,"Keflavik Naval Air Station, REK"
+118,BIBD,medium_airport,Bildudalur Airport,65.641296,-23.5462,18,EU,IS,IS-4,Bildudalur,no,BIBD,BIU,BIBD,,,https://en.wikipedia.org/wiki/B%C3%ADldudalur_Airport,
+119,BIEG,medium_airport,Egilsstaðir Airport,65.2833023071289,-14.401399612426758,76,EU,IS,IS-7,Egilsstaðir,yes,BIEG,EGS,BIEG,,,https://en.wikipedia.org/wiki/Egilssta%C3%B0ir_Airport,
+31549,BIGR,medium_airport,Grímsey Airport,66.5458,-18.0173,66,EU,IS,IS-6,Grímsey/Sandvík,yes,BIGR,GRY,BIGR,,https://www.innanlandsflugvellir.is/en/grimsey-airport,https://en.wikipedia.org/wiki/Gr%C3%ADmsey_Airport,Sandvík
+30709,BIAE,small_airport,Arngerðareyri Airport,65.90470123291016,-22.363300323486328,20,EU,IS,IS-4,Arngerðareyri,no,,,BIAE,,,,
+30710,BIAL,small_airport,Álftaver Airport,63.53979,-18.44374,160,EU,IS,IS-8,Álftaver,no,,,BIAL,,,,
+30712,BIBA,small_airport,Bakki Airport,63.556099,-20.137501,45,EU,IS,IS-8,Bakki,no,BIBA,,BIBA,,,https://en.wikipedia.org/wiki/Bakki_Airport,
+343522,IS-0002,heliport,Hrauneyjarfoss Heliport,64.20043,-19.25403,1241,EU,IS,IS-8,Hella,no,,,,,,,
+30759,BIBK,closed,Bakkafjörður Airport,66.021896,-14.8244,14,EU,IS,IS-6,Bakkafjörður,no,,,,,,,"BIBK, BJD"
+2563,ELLX,large_airport,Luxembourg-Findel International Airport,49.626845,6.212134,1234,EU,LU,LU-L,Luxembourg,yes,ELLX,LUX,ELLX,,https://www.lux-airport.lu/en/,https://en.wikipedia.org/wiki/Luxembourg-Findel_International_Airport,
+30188,ELNT,small_airport,Wiltz-Noertrange Airfield,49.981098,5.91778,1522,EU,LU,LU-W,Winseler,no,,,ELNT,,http://www.geocities.com/CapeCanaveral/Lab/3407/noertran.html,https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Noertrange,
+31003,ELUS,small_airport,Useldange Glider Field,49.768155,5.965962,928,EU,LU,LU-RD,Useldange,no,,,ELUS,,http://www.clvv.lu/index.php?locale=en&l1=elus1&menu=li6,https://fr.wikipedia.org/wiki/A%C3%A9rodrome_d%27Useldange,
+43763,LU-0001,heliport,Ettelbruck Heliport,49.85432,6.094475,666,EU,LU,LU-D,Ettelbruck,no,,,ELET,,,,
+43765,LU-0003,heliport,Luxembourg Hospital Heliport,49.619279,6.102534,1079,EU,LU,LU-L,Luxembourg,no,,,ELLC,,,,
+43764,LU-0002,closed,Medernach / Kitzebour Ultralight Airfield,49.7892,6.24111,1171,EU,LU,LU-D,Medernach,no,,,,,http://www.aeroplume.lu/,,ELMD
+4427,LMML,large_airport,Malta International Airport,35.845932,14.491546,300,EU,MT,MT-25,Valletta,yes,LMML,MLA,LMML,,https://www.maltairport.com/,https://en.wikipedia.org/wiki/Malta_International_Airport,"Luqa Airport, Valletta, Gudja, RAF Luqa"
+35207,LMMG,heliport,Xewkija Heliport,36.027199,14.2728,322,EU,MT,MT-62,Gozo,yes,LMMG,GZM,LMMG,,,https://en.wikipedia.org/wiki/Xewkija_Heliport,
+312346,MT-0001,closed,RAF Hal Far,35.81333,14.513379,235,EU,MT,MT-05,,no,,,,,,https://en.wikipedia.org/wiki/RAF_Hal_Far,HMS Falcon
+3037,FYWB,large_airport,Walvis Bay International Airport,-22.979332,14.647102,299,AF,NA,NA-ER,Walvis Bay(Rooikop),yes,FYWB,WVB,FYWB,,https://www.airports.com.na/airports/overview/44/,https://en.wikipedia.org/wiki/Walvis_Bay_Airport,SAAFB Rooikop
+3039,FYWH,large_airport,Hosea Kutako International Airport,-22.4799,17.4709,5640,AF,NA,NA-KH,Windhoek,yes,FYWH,WDH,FYWH,,http://airports.com.na/,https://en.wikipedia.org/wiki/Windhoek_Hosea_Kutako_International_Airport,J.G. Strijdom Airport
+3024,FYAR,medium_airport,Arandis Airport,-22.461875,14.979322,1905,AF,NA,NA-ER,Arandis,no,FYAR,ADI,FYAR,,,https://en.wikipedia.org/wiki/Arandis_Airport,
+3026,FYGF,medium_airport,Grootfontein Airport,-19.6022,18.1227,4636,AF,NA,NA-OD,Grootfontein,no,FYGF,GFY,FYGF,,,https://en.wikipedia.org/wiki/Grootfontein_Air_Force_Base,
+315385,FYAA,small_airport,Ai-Ais Airport,-27.995,17.5966,2000,AF,NA,NA-KA,Ai-Ais,no,FYAA,AIW,FYAA,,,,
+29539,FYAB,small_airport,Aroab B Airport,-26.7761,19.633101,3235,AF,NA,NA-KA,Aroab,no,FYAB,,FYAB,,,,
+602490,FYAD,small_airport,Aandster Airstrip,-25.355245,16.105086,3312,AF,NA,NA-HA,Aandster,no,FYAD,,FYAD,,,,
+606497,FYBW,closed,Bwabwata Airstrip,-17.819553,22.56441,3286,AF,NA,NA-CA,Bwabwata,no,,,,,,,FYBW
+30709,BIAE,small_airport,Arngerðareyri Airport,65.90470123291016,-22.363300323486328,20,EU,IS,IS-4,Arngerðareyri,no,,,BIAE,,,,
+9000001,XXNC,large_airport,Sample Airport Without Country,65.656573,-18.072018,6,EU,,,Akureyri,yes,BIAR,AEY,BIAR,,https://www.innanlandsflugvellir.is/en/akureyri-airport/,https://en.wikipedia.org/wiki/Akureyri_Airport,
+9000002,XXZZ,large_airport,Sample Airport With Unknown Country,65.656573,-18.072018,6,EU,ZZ,ZZ-U-A,Akureyri,yes,BIAR,AEY,BIAR,,https://www.innanlandsflugvellir.is/en/akureyri-airport/,https://en.wikipedia.org/wiki/Akureyri_Airport,

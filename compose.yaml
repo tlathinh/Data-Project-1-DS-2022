@@ -1,0 +1,41 @@
+# Local MySQL for the optional database load.
+# Credentials come from .env (copy .env.example to .env first); none are stored here.
+#   cp .env.example .env
+#   docker compose run --rm etl                         # pipeline -> CSV, JSON and MySQL
+#   docker compose run --rm etl python -m pytest -v     # all tests, incl. MySQL test
+#   docker compose down -v                              # stop and delete the database
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?set MYSQL_ROOT_PASSWORD in .env}
+      MYSQL_DATABASE: ${DBNAME:?set DBNAME in .env}
+      MYSQL_USER: ${DBUSER:?set DBUSER in .env}
+      MYSQL_PASSWORD: ${DBPASS:?set DBPASS in .env}
+    volumes:
+      - mysql-data:/var/lib/mysql      # database persists between runs
+    healthcheck:
+      # TCP ping: only succeeds once the real server (not the init server) is up
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u\"$$MYSQL_USER\" -p\"$$MYSQL_PASSWORD\""]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+
+  etl:
+    build: .
+    image: airports-etl
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:            # only the DB* variables, not the MySQL root password
+      DBHOST: ${DBHOST:-mysql}
+      DBPORT: ${DBPORT:-3306}
+      DBUSER: ${DBUSER}
+      DBPASS: ${DBPASS}
+      DBNAME: ${DBNAME}
+      DBTABLE: ${DBTABLE:-airport_counts}
+    volumes:
+      - ./output:/output
+
+volumes:
+  mysql-data:

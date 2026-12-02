@@ -1,0 +1,12 @@
+# Pipeline output (top-level only; evidence/*/output/ is committed)
+/output/
+__pycache__/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Full OurAirports data: download from https://ourairports.com/data/ (sample is in data/sample/)
+/data/airports.csv
+/data/countries.csv
+/data/airport_counts_by_country.csv

@@ -1,0 +1,10 @@
+.git
+output/
+**/__pycache__
+.pytest_cache
+data/airports.csv
+data/countries.csv
+data/airport_counts_by_country.csv
+data/eda.ipynb
+.env
+.env.*

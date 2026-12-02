@@ -1,0 +1,26 @@
+Name:      ghcr.io/tlathinh/airports-etl:1.0.0
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:d02c6b566dd09df50d5908db5b799f08bc5fcd855e5724daa82b385eb7708e0d
+           
+Manifests: 
+  Name:        ghcr.io/tlathinh/airports-etl:1.0.0@sha256:011a302dd3217543e39b959dfa8cadf78214c824fb9a3d7b554e217400f7746f
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/amd64
+               
+  Name:        ghcr.io/tlathinh/airports-etl:1.0.0@sha256:bd5a0f55d38fa556e1610169a9b86bb85d7d2495d05b73b32030652ac37b8a8e
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/arm64
+               
+  Name:        ghcr.io/tlathinh/airports-etl:1.0.0@sha256:7da189c84681b17a4a118e947ae03e3221315dcd7631f1203e646b929d9ca718
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    vnd.docker.reference.digest: sha256:011a302dd3217543e39b959dfa8cadf78214c824fb9a3d7b554e217400f7746f
+    vnd.docker.reference.type:   attestation-manifest
+               
+  Name:        ghcr.io/tlathinh/airports-etl:1.0.0@sha256:273e7f8bb3ad205aa3d0ee3312d6858b7b2a7097af88d36925ac09d0fe00c8be
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    vnd.docker.reference.type:   attestation-manifest
+    vnd.docker.reference.digest: sha256:bd5a0f55d38fa556e1610169a9b86bb85d7d2495d05b73b32030652ac37b8a8e
